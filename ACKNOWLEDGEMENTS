@@ -1,0 +1,29 @@
+THIRD-PARTY ACKNOWLEDGEMENTS
+
+1. X3D-M Architecture and Pretrained Weights
+
+This project uses the X3D-M video recognition
+architecture, initialized using the pretrained
+Kinetics-400 checkpoint distributed through
+PyTorchVideo.
+
+The model was subsequently fine-tuned on our
+dataset and exported to ONNX format.
+
+PyTorchVideo:
+https://github.com/facebookresearch/pytorchvideo
+
+X3D Paper:
+Feichtenhofer, C. (2020).
+X3D: Expanding Architectures for Efficient
+Video Recognition. CVPR 2020.
+
+
+2. ONNX Runtime
+
+Used for model inference.
+
+Repository:
+https://github.com/microsoft/onnxruntime
+
+License: MIT
